@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v7.1.0
         with:
           node-version-file: .node-version
-      - uses: pnpm/action-setup@v6.1.0
+      - uses: pnpm/action-setup@v6.1.1
       - name: Install Redis for integration tests
         run: |
           sudo apt-get update -qq
