@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.5",
-    "@upstash/redis": "^1.40.0",
+    "@upstash/redis": "^1.41.1",
     "hono": "^4.13.14"
   },
   "devDependencies": {
